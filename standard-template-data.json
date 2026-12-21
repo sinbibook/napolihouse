@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-03T03:17:18.796165796Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-21T02:55:14.182216590Z",
     "templateType": "trip_a",
     "propertyId": "3a530060-bac2-4154-8ca1-be53d8160870",
     "homepageId": "01a1960d-2229-7624-881e-6b2fb07494ed"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의",
-    "usageGuide": "[공지사항]\n※ 두 개 이상의 객실 예약 시 사전문의 부탁드립니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 바베큐 형태: 숯불\n- 이용 요금: 2~4인 기준 30,000원 / 추가 1인 5,000원(1박기준/현장결제)\n- 이용 시간: 15:00 ~ 22:00\n- 강풍 시: 이용 불가\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 전기그릴\n- 이용 요금: 1회 20,000원 (1박기준/현장결제)\n- 신청 시간: 제한없음\n- 이용 시간: 제한없음\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n\n[공용 바베큐]\n- 이용 객실: 전 객실\n- 바베큐 형태: 숯불\n- 이용 요금: 2~4인 기준 30,000원 / 추가 1인 5,000원(1박기준/현장결제)\n- 이용 시간: 15:00 ~ 22:00\n- 강풍 시: 이용 불가\n\n[애견동반]\n- 이용 객실: 전객실\n- 이용 요금: 1마리당 15,000원(1박기준/현장결제)\n- 제한 무게: 8kg미만\n- 제한 마릿수: 2마리\n- 제한 사항: 반려묘 동반 불가, 반려견 8kg초과 입실불가, 반려견 혼자두고 외출금지\n- 애견 비품: 애견식기, 애견패드\n※ 반려묘 동반 불가 (적발시 퇴실, 환불 불가) / 반려견 8KG초과시 입실불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 객실 당 가능대수 넉넉함\n\n[교통편]\n[자가용 이용 시]\n- 도로명 주소 : 강원 고성군 토성면 교암길 24 나폴리하우스 펜션\n- 지번 주소 : 강원 고성군 토성면 교암리 179\n\n[대중교통 이용 시]\n- 속초시외버스터미널  한국전력 정류장  7-1,9-1,88,1-1 버스 탑승  우림연립 하차후 환승  1 버스 탑승  금화정입구 하차  도보 2분\n\n[주변관광지]\n- 1.천학정 (도보 약 6분)\n- 2.아야진항 (차량 약 5분)\n- 3.아바이마을 (차량 약 22분)\n- 4.한화리조트 설악 워터피아 (차량 약 28분)\n- 5.설악산 국립공원 (차량 약 29분)",
+    "usageGuide": "※ 두 개 이상의 객실 예약 시 사전문의 부탁드립니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 사전 문의\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 1인 20,000원\n(1박기준/현장결제)\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 바베큐 형태: 숯불\n- 이용 요금: 2~4인 기준 30,000원 / 추가 1인 5,000원(1박기준/현장결제)\n- 이용 시간: 15:00 ~ 22:00\n- 강풍 시: 이용 불가\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 전기그릴\n- 이용 요금: 1회 20,000원 (1박기준/현장결제)\n- 신청 시간: 제한없음\n- 이용 시간: 제한없음\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n\n[공용 바베큐]\n- 이용 객실: 전 객실\n- 바베큐 형태: 숯불\n- 이용 요금: 2~4인 기준 30,000원 / 추가 1인 5,000원(1박기준/현장결제)\n- 이용 시간: 15:00 ~ 22:00\n- 강풍 시: 이용 불가\n\n[애견동반]\n- 이용 객실: 전객실\n- 이용 요금: 1마리당 15,000원(1박기준/현장결제)\n- 제한 무게: 8kg미만\n- 제한 마릿수: 2마리\n- 제한 사항: 반려묘 동반 불가, 반려견 8kg초과 입실불가, 반려견 혼자두고 외출금지\n- 애견 비품: 애견식기, 애견패드\n※ 반려묘 동반 불가 (적발시 퇴실, 환불 불가) / 반려견 8KG초과시 입실불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 객실 당 가능대수 넉넉함\n\n[교통편]\n[자가용 이용 시]\n- 도로명 주소 : 강원 고성군 토성면 교암길 24 나폴리하우스 펜션\n- 지번 주소 : 강원 고성군 토성면 교암리 179\n\n[대중교통 이용 시]\n- 속초시외버스터미널  한국전력 정류장  7-1,9-1,88,1-1 버스 탑승  우림연립 하차후 환승  1 버스 탑승  금화정입구 하차  도보 2분\n\n[주변관광지]\n- 1.천학정 (도보 약 6분)\n- 2.아야진항 (차량 약 5분)\n- 3.아바이마을 (차량 약 22분)\n- 4.한화리조트 설악 워터피아 (차량 약 28분)\n- 5.설악산 국립공원 (차량 약 29분)",
     "reservationGuide": "※ 두 개 이상의 객실 예약 시 사전문의 부탁드립니다.",
     "province": "도/시",
     "city": "시/군/구",
@@ -1062,23 +1062,24 @@
     },
     {
       "id": "e005de59-1f1d-452d-b71c-c02e212fabb7",
-      "name": "2층오션뷰206(객실현장배정/바베큐/애견동반)",
-      "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 10.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,OTT,식탁,전자레인지,드라이기,무선인터넷,와이파이,가스레인지,비누,샴푸,타월,린스,바디워시,치약,애견 배변패드,애견식기류",
+      "name": "2층 스위트룸 206(오션뷰/바비큐/애견동반)",
+      "description": "원룸형, 침대룸(퀸침대2)+온돌룸(침구세트2)+주방2+화장실2\r\n바다전망, 20평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,OTT,식탁,전자레인지,드라이기,무선인터넷,와이파이,가스레인지,비누,샴푸,타월,린스,바디워시,치약,애견 배변패드,애견식기류,단체,커피포트",
       "roomInfo": "",
       "usageGuide": "원룸형: 침대룸(퀸1)+주방+화장실\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 유아~성인: 1인 15,000원",
       "group": null,
-      "size": 33.06,
-      "baseOccupancy": 2,
-      "maxOccupancy": 4,
+      "size": 66.12,
+      "baseOccupancy": 4,
+      "maxOccupancy": 8,
       "totalRoomCount": {
         "bedroom": 1,
-        "bathroom": 1,
+        "bathroom": 2,
         "livingRoom": 0,
-        "ondol": 0,
-        "kitchen": 1
+        "ondol": 1,
+        "kitchen": 2
       },
       "bedTypes": [
-        "퀸 베드"
+        "퀸 베드",
+        "바닥침구"
       ],
       "bedConfigs": [
         {
@@ -1088,11 +1089,25 @@
             "double": 0,
             "single": 0,
             "bunkBed": 0,
-            "queen": 1,
+            "queen": 2,
             "king": 0,
             "family": 0,
             "sofaBed": 0,
             "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 2
           }
         }
       ],
@@ -1106,6 +1121,7 @@
         "전기밥솥",
         "냉장고",
         "전자레인지",
+        "전기포트",
         "금연",
         "샴푸",
         "린스",
@@ -1114,6 +1130,7 @@
         "가스레인지",
         "치약",
         "비누",
+        "단체",
         "남녀공용",
         "OTT",
         "욕실용품",
@@ -1143,7 +1160,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a19f09-8a5b-74d5-abfa-5b825a14839e",
+              "id": "01a29686-345d-7851-b58b-33836525cd1a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/ca4yoGdKAO9X.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1153,7 +1170,7 @@
           ],
           "interior": [
             {
-              "id": "01a19f09-8a5b-74ea-a166-7cee7c85000f",
+              "id": "01a29686-345d-7861-981d-deefbdfa3761",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/41rkUINv2Xiw.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1161,7 +1178,7 @@
               "blockId": null
             },
             {
-              "id": "01a19f09-8a5b-74fd-bf49-4975eade82ef",
+              "id": "01a29686-345d-7879-9169-0dd61db6a40f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/T6oveWrS18FR.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1169,7 +1186,7 @@
               "blockId": null
             },
             {
-              "id": "01a19f09-8a5b-750d-9013-9aec1842f051",
+              "id": "01a29686-345d-7887-a599-ec5f52729491",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/KzT7Fru1IkMo.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1177,7 +1194,7 @@
               "blockId": null
             },
             {
-              "id": "01a19f09-8a5b-751f-bccb-af3680d523f1",
+              "id": "01a29686-345d-7898-be1c-3d4ba9443e7d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/7lQosOgIEaJG.jpg",
               "sortOrder": 12,
               "description": "",
@@ -1185,7 +1202,7 @@
               "blockId": null
             },
             {
-              "id": "01a19f09-8a5b-7531-82e6-ef065d09eee3",
+              "id": "01a29686-345d-78a6-9a18-2bc17eb39dbd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/JvsFp6XLIn9g.jpg",
               "sortOrder": 13,
               "description": "",
@@ -1193,7 +1210,7 @@
               "blockId": null
             },
             {
-              "id": "01a19f09-8a5b-7542-8583-e30109a5c251",
+              "id": "01a29686-345d-78bb-bdf9-4526d53d57cf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/vn40AKu9NxMY.jpg",
               "sortOrder": 14,
               "description": "",
@@ -1205,152 +1222,6 @@
         }
       ],
       "displayOrder": 5
-    },
-    {
-      "id": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-      "name": "2층오션뷰207(객실현장배정/바베큐/애견동반)",
-      "description": "원룸형, 침대룸(퀸침대1)+주방1+화장실1\r\n바다전망, 10.00평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,OTT,식탁,전자레인지,드라이기,무선인터넷,와이파이,가스레인지,비누,샴푸,타월,린스,바디워시,치약,애견 배변패드,애견식기류",
-      "roomInfo": "",
-      "usageGuide": "원룸형: 침대룸(퀸1)+주방+화장실\r\n\r\n[인원추가(1박기준/현장결제)]\r\n- 유아~성인: 1인 15,000원",
-      "group": null,
-      "size": 33.06,
-      "baseOccupancy": 2,
-      "maxOccupancy": 4,
-      "totalRoomCount": {
-        "bedroom": 1,
-        "bathroom": 1,
-        "livingRoom": 0,
-        "ondol": 0,
-        "kitchen": 1
-      },
-      "bedTypes": [
-        "퀸 베드"
-      ],
-      "bedConfigs": [
-        {
-          "roomIndex": 1,
-          "roomKind": "bedroom",
-          "bedCount": {
-            "double": 0,
-            "single": 0,
-            "bunkBed": 0,
-            "queen": 1,
-            "king": 0,
-            "family": 0,
-            "sofaBed": 0,
-            "beddingSet": 0
-          }
-        }
-      ],
-      "amenities": [
-        "헤어드라이어",
-        "수건",
-        "에어컨",
-        "TV",
-        "무선인터넷",
-        "취사시설/도구",
-        "전기밥솥",
-        "냉장고",
-        "전자레인지",
-        "금연",
-        "샴푸",
-        "린스",
-        "바디워시",
-        "무료 WiFi",
-        "가스레인지",
-        "치약",
-        "비누",
-        "남녀공용",
-        "OTT",
-        "욕실용품",
-        "애견식기류",
-        "애견 배변패드",
-        "식탁"
-      ],
-      "roomViews": [
-        "바다전망(씨뷰)"
-      ],
-      "roomStructures": [
-        "원룸형"
-      ],
-      "status": "active",
-      "timeSettings": {
-        "timeSettingType": "property",
-        "checkin": "15:00",
-        "checkout": "11:00",
-        "checkinDeadline": "22:00"
-      },
-      "roomOptions": {
-        "petState": "Y",
-        "poolState": "N",
-        "barbecueState": "Y"
-      },
-      "images": [
-        {
-          "thumbnail": [
-            {
-              "id": "01a19f09-8628-791d-ad1d-a846a673a9cc",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/xKye2la1JMfP.jpg",
-              "sortOrder": 8,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            }
-          ],
-          "interior": [
-            {
-              "id": "01a19f09-8628-792a-84e7-10894215b115",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/ejLBHIaKM4z1.jpg",
-              "sortOrder": 9,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a19f09-8628-7936-9355-1caf30741ee5",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/uhInBvl2f9GA.jpg",
-              "sortOrder": 10,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a19f09-8628-7943-ae1d-f33d456f77ed",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/yHbixXTPe3jv.jpg",
-              "sortOrder": 11,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a19f09-8628-79ce-a71e-a6933f75f7f9",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/qbA12vgzaLjl.jpg",
-              "sortOrder": 12,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a19f09-8628-79ea-abc5-64f6d624a984",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/3hbrNMnIi4l5.jpg",
-              "sortOrder": 13,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a19f09-8628-79fa-9ef2-8cdf7b452099",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/10/KeHkRZ3CvMdJ.jpg",
-              "sortOrder": 14,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            }
-          ],
-          "exterior": [ ]
-        }
-      ],
-      "displayOrder": 6
     },
     {
       "id": "d6d5c454-53c7-48e6-b236-8497613bd212",
@@ -4008,140 +3879,6 @@
               "description": "room_bnr1:0",
               "isSelected": true,
               "blockId": "e005de59-1f1d-452d-b71c-c02e212fabb7",
-              "category": "roomtype_exterior"
-            }
-          ],
-          "nameEn": "",
-          "groupName": ""
-        },
-        {
-          "id": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-          "name": "2층오션뷰207(객실현장배정/바베큐/애견동반)",
-          "images": [
-            {
-              "id": "01a1961c-9596-7ecb-aa38-8a658bbbcebe",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_thumbnail/1793519815931-lmzy368x50.jpg",
-              "sortOrder": 5,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_thumbnail"
-            },
-            {
-              "id": "01a1961c-a3c5-7e9d-8978-3f2f7c48d45c",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816437-d5xkei5e96.jpg",
-              "sortOrder": 33,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1961c-a3ca-7ab0-b77c-0f4fe06598c8",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816049-jdyx60ldhi.jpg",
-              "sortOrder": 34,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1961c-a471-7812-b49e-5652541aac00",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816035-19nv9rggug.jpg",
-              "sortOrder": 35,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1961c-a472-75f5-8468-739b897af919",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816335-zwr3mxvi60.jpg",
-              "sortOrder": 36,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1961c-a411-7e86-88f1-8f5600329baf",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816332-shl987y4eo.jpg",
-              "sortOrder": 37,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1961c-a42b-7c0e-80ca-6c705bfd6e15",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816432-8yfggj65ay.jpg",
-              "sortOrder": 38,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1961c-971b-7a14-9f82-54408c3ffe51",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_interior/1793519816055-ak9l450xbe.jpg",
-              "sortOrder": 39,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_interior"
-            },
-            {
-              "id": "01a1960d-9e69-73fb-acdd-51ab7d7c1275",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_exterior/1793518827710-xh8aryz0mv.jpg",
-              "sortOrder": 30,
-              "description": "room_bnr1:0",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_exterior"
-            },
-            {
-              "id": "01a1960d-9e76-7d78-bb72-297cd59438ee",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_exterior/1793518827882-p67tmw0foa.jpg",
-              "sortOrder": 31,
-              "description": "room_bnr1:1",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_exterior"
-            },
-            {
-              "id": "01a1960d-9e9b-7276-9029-de626a6040be",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_exterior/1793518827973-stph25vv3a.jpg",
-              "sortOrder": 32,
-              "description": "room_parallax:0",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_exterior"
-            },
-            {
-              "id": "01a1960d-9e92-7f0d-8d8c-4f9476d5f647",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_exterior/1793518828034-8kfvtxn3l2.jpg",
-              "sortOrder": 33,
-              "description": "room_bnr2:0",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_exterior"
-            },
-            {
-              "id": "01a1960d-9e9a-762b-aab1-f09d4ec810ef",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_exterior/1793518828051-c1kp0n6xc8.jpg",
-              "sortOrder": 34,
-              "description": "room_bnr2:1",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
-              "category": "roomtype_exterior"
-            },
-            {
-              "id": "01a1961c-a2d8-7aa8-ae97-92fc9383f37f",
-              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1960d-2229-7624-881e-6b2fb07494ed/roomtype_exterior/1793519816446-ycq57uto1l.jpg",
-              "sortOrder": 35,
-              "description": "",
-              "isSelected": true,
-              "blockId": "07f8fba4-56f0-491d-9511-b43fd70d71ed",
               "category": "roomtype_exterior"
             }
           ],
